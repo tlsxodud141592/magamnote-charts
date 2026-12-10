@@ -1,0 +1,2 @@
+# magamnote-charts
+magamnote-charts
